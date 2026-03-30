@@ -1,0 +1,45 @@
+name: login_architecture_app
+description: "Simple Flutter app to demonstrate clean architecture with BLoC."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # State management
+  flutter_bloc: ^8.1.3
+  equatable: ^2.0.5
+
+  # Dependency injection
+  get_it: ^7.6.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+  # Testing BLoC
+  bloc_test: ^9.1.5
+
+flutter:
+  uses-material-design: true
+
+  # Example assets (not required for this project)
+  # assets:
+  #   - assets/images/
+
+  # Optional fonts (you can skip this if not needed)
+  # fonts:
+  #   - family: Poppins
+  #     fonts:
+  #       - asset: assets/fonts/Poppins-Regular.ttf
+  #       - asset: assets/fonts/Poppins-Bold.ttf
+  #         weight: 700
